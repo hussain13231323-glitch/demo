@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" id="themeColor" content="#07090F">
+<meta name="description" content="Demo Studio — منصة عربية لصناع المحتوى داخل Muse: 100 ستايل ومهارات واستوديو تفاعلي وبرومبتات إنتاجية بالعربية والإنجليزية.">
+<title>ديمو | Demo Studio</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./css/tokens.css">
+<link rel="stylesheet" href="./css/style.css">
+<script src="./js/file-guard.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى / Skip to content</a>
+<section id="fileGuard" class="file-guard" hidden>
+  <img src="./assets/channel-avatar-ui.webp" alt="صورة قناة ديمو" width="84" height="84">
+  <h1>افتح الموقع بطريقة صحيحة</h1>
+  <p>فتحت الملف مباشرة من جهازك، والمتصفح يمنع بهذه الطريقة تحميل أجزاء الموقع، فتظهر شاشة ناقصة. الحل بسيط:</p>
+  <ol>
+    <li><strong>الأسهل:</strong> ارفع مجلد الموقع إلى Cloudflare Pages وافتح الرابط الذي يعطيك إياه.</li>
+    <li><strong>على جهازك:</strong> شغّل خادمًا محليًا صغيرًا داخل مجلد الموقع، مثل أمر <code>python -m http.server</code>، ثم افتح <code>http://localhost:8000</code> في المتصفح.</li>
+  </ol>
+  <p class="muted">بياناتك واختياراتك لا تضيع؛ هي محفوظة على جهازك وتظهر عند الفتح الصحيح.</p>
+</section>
+<div class="shell">
+  <aside class="sidebar" aria-label="التنقل الرئيسي">
+    <a class="brand" href="#/home"><img src="./assets/channel-avatar-ui.webp" alt="صورة قناة ديمو" width="46" height="46"><span><strong>ديمو | Demo</strong><small>Demo Studio</small></span></a>
+    <nav id="sideNav"></nav>
+    <div class="side-note" id="sideNote"></div>
+  </aside>
+  <div class="content">
+    <header class="topbar">
+      <a class="brand mobile-brand" href="#/home"><img src="./assets/channel-avatar-ui.webp" alt="" width="38" height="38"><span><strong>ديمو | Demo</strong><small>@c7h_si</small></span></a>
+      <div class="searchbox"><label class="sr" for="globalSearch">بحث / Search</label><input id="globalSearch" type="search"></div>
+      <button class="btn ghost" id="langBtn" type="button">EN</button>
+      <button class="btn ghost" id="installBtn" type="button" hidden>تثبيت التطبيق</button>
+    </header>
+    <div id="offlineBar" class="offline" hidden></div>
+    <main id="main" tabindex="-1"></main>
+    <footer class="footer" id="footer"></footer>
+  </div>
+</div>
+<nav class="bottomnav" id="bottomNav" aria-label="تنقل الهاتف"></nav>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="moreSheet" class="more-sheet" aria-label="المزيد"></dialog>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>
